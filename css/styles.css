@@ -307,13 +307,13 @@ cursor:pointer;
 
 .btn-vaciar-carrito{
     background-color: rgb(252, 78, 55);
-    margin: 1rem;
-    padding: 2%;
+    margin: 2rem;
+    padding: 2rem;
 }
 .btn-comprar{
     background-color: rgb(132, 248, 100);
-    margin: 1rem;
-    padding: 2%;
+    margin: 2rem;
+    padding: 2rem;
 }
 
 /* FORMULARIO */

@@ -14,6 +14,7 @@ const renderizarCarrito = () => {
     actualizarContador(carrito);
     const contenedor = document.getElementById("contenedor-carrito")
     const divAcciones = document.getElementById("acciones-carrito")
+    const divResumen = document.getElementById("resumen-carrito")
 
     //porque necesito empezar de cero cada vez que renderizo. Boora el html antes de reescribirlo
     contenedor.innerHTML = "";
@@ -34,8 +35,10 @@ const renderizarCarrito = () => {
         const tarjeta = document.createElement("article");
         const img = document.createElement("img");
         const titulo = document.createElement("h3")
+        const descripcion = document.createElement("p")
         const precio = document.createElement("p")
         const botonEliminar = document.createElement("button");
+        
 
 
         tarjeta.classList.add("card","text-dark")
@@ -43,7 +46,8 @@ const renderizarCarrito = () => {
         img.src= `../${producto.img}`;
         img.alt = producto.nombre;
         titulo.textContent = producto.nombre;
-        precio.src= `$${producto.precio}`;
+        descripcion.textContent = producto.descripcion;
+        precio.innerHTML= `$${producto.precio}`;
         botonEliminar.classList.add("btn", "text-dark", "btn-eliminar-carrito");
         botonEliminar.textContent = "Eliminar producto";
         botonEliminar.addEventListener("click", () => {
@@ -53,12 +57,14 @@ const renderizarCarrito = () => {
         })
         tarjeta.appendChild(img);
         tarjeta.appendChild(titulo);
+        tarjeta.appendChild(descripcion);
         tarjeta.appendChild(precio);
         tarjeta.appendChild(botonEliminar);
         contenedor.appendChild(tarjeta);
         //console.log(producto.nombre)
     });
 
+    console.log("btns no tendría que llegar acá si está vacío")
     const btnVaciar = document.createElement("button");
     btnVaciar.classList.add("btn", "btn-vaciar-carrito")
     btnVaciar.textContent = "Vaciar Carrito";
@@ -74,8 +80,15 @@ const renderizarCarrito = () => {
         renderizarCarrito()
     })
 
-    contenedor.appendChild(btnVaciar)
-    contenedor.appendChild(btnComprar)
+    const totalAPagar = document.createElement("h2");
+    let total = 0;
+    carrito.map((producto) => {
+        total = total + producto.precio;
+    })
+    totalAPagar.innerHTML = "Total a pagar: $ "+ total;
+    divAcciones.appendChild(btnVaciar)
+    divAcciones.appendChild(btnComprar)
+    divResumen.appendChild(totalAPagar)
 }
    
     document.addEventListener("DOMContentLoaded", () => {
