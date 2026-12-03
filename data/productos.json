@@ -26,5 +26,34 @@
         "descripcion":"Tiberium C&C",
         "precio":4500,
         "img":"img/productos/Tiberium.jpeg"  
+    },
+    {
+        "id":"5",
+        "nombre":"Yellow",
+        "descripcion":"Ureum mineralis",
+        "precio":2500,
+        "img":"img/productos/Yellow.jpeg"  
+    },
+    {
+        "id":"6",
+        "nombre":"Pink Panther",
+        "descripcion":"Rosae mineralis",
+        "precio":7500,
+        "img":"img/productos/Pink.jpeg"  
+    },
+    {
+        "id":"7",
+        "nombre":"Purple",
+        "descripcion":"Ostrum mineralis",
+        "precio":9600,
+        "img":"img/productos/PurpleMyst.jpeg"  
+    }
+    ,
+    {
+        "id":"8",
+        "nombre":"Red Gem",
+        "descripcion":"Ruber mineralis",
+        "precio":18600,
+        "img":"img/productos/RedGem.jpeg"  
     }
 ]

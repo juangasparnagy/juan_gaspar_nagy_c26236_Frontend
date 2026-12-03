@@ -10,6 +10,7 @@ import {actualizarContador} from "./ui.js";
 
 const renderizarCarrito = () => {
     const carrito = obtenerCarrito();
+    let total = 0;
     
     actualizarContador(carrito);
     const contenedor = document.getElementById("contenedor-carrito")
@@ -20,18 +21,23 @@ const renderizarCarrito = () => {
     contenedor.innerHTML = "";
     divAcciones.innerHTML = "";
 
-    //para que no halla botones si está vacío
+    //para que no haya botones si está vacío
     if(!carrito.length){
         //console.log("carrito length" + carrito.length)
         const mensaje = document.createElement("p");
         mensaje.classList.add("mensaje-carrito-vacío");
         mensaje.textContent = "Carrito vacío";
         contenedor.appendChild(mensaje)
+        //Esto lo uso porque confirm no refresca toda la página, solución rápida
+        let totalTemp = document.getElementById("total-a-pagar")
+        if(totalTemp){
+            //console.log(totalTemp)
+            totalTemp.textContent = ""}
         //Usamos early return para que no siga con resto de la función, para no usar else tampoco
         return;
     }
     carrito.forEach((producto, index) => {
-        //console.log(producto.nombre);
+        console.log(producto.nombre);
         const tarjeta = document.createElement("article");
         const img = document.createElement("img");
         const titulo = document.createElement("h3")
@@ -64,7 +70,7 @@ const renderizarCarrito = () => {
         //console.log(producto.nombre)
     });
 
-    console.log("btns no tendría que llegar acá si está vacío")
+    
     const btnVaciar = document.createElement("button");
     btnVaciar.classList.add("btn", "btn-vaciar-carrito")
     btnVaciar.textContent = "Vaciar Carrito";
@@ -78,17 +84,32 @@ const renderizarCarrito = () => {
     btnComprar.addEventListener("click", () => {
         comprar();
         renderizarCarrito()
+        //para cuando el confirm da cancelar, reviso antes de pegar el resumen
+
     })
 
     const totalAPagar = document.createElement("h2");
-    let total = 0;
+    totalAPagar.setAttribute("id","total-a-pagar")
+    
     carrito.map((producto) => {
         total = total + producto.precio;
     })
-    totalAPagar.innerHTML = "Total a pagar: $ "+ total;
+    //console.log("btns no tendría que llegar acá si está vacío")
+    totalAPagar.textContent = "Total a pagar: $ "+ total;
     divAcciones.appendChild(btnVaciar)
     divAcciones.appendChild(btnComprar)
-    divResumen.appendChild(totalAPagar)
+    
+    //Esto lo uso porque confirm no refresca toda la página, solución rápida
+    //totalAPagar se agrega sólo si no existe
+    let totalTemp = document.getElementById("total-a-pagar")
+        if(totalTemp){
+            totalAPagar.textContent = "Total a pagar: $ "+ total;
+            
+        }else{
+            totalAPagar.textContent = "Total a pagar: $ "+ total;
+            divResumen.appendChild(totalAPagar)
+        }
+    
 }
    
     document.addEventListener("DOMContentLoaded", () => {
