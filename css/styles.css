@@ -89,6 +89,7 @@ body, main, section, article{
 
 .subBody{
     padding-top: 20vh;
+    min-height: 88vh;
     /* no se usa a menos que decida fixed para footer */
     /* padding-bottom: 10vw; */
     font-size: 2rem;
@@ -179,7 +180,8 @@ main{
     border:solid;
     border-radius: 1rem;
     background-color: lawngreen;
-    cursor: pointer
+    cursor: pointer;
+    padding: 1rem
 }
 .btn:hover{
     background-color: aqua;
@@ -227,7 +229,7 @@ ol{
 }
 footer{
     min-width: 100vw;
-    max-height: 5vh;
+    min-height: 5vh;
     color: white;
     text-align: center;
     align-items: center;
@@ -290,6 +292,28 @@ cursor:pointer;
     /*para que respete el siguiente renglón*/
     display: block;
     
+}
+
+/*carrito*/
+.mensaje-carrito-vacío{
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.acciones-carrito{
+    margin-top: 2rem;
+}
+
+.btn-vaciar-carrito{
+    background-color: rgb(252, 78, 55);
+    margin: 1rem;
+    padding: 2%;
+}
+.btn-comprar{
+    background-color: rgb(132, 248, 100);
+    margin: 1rem;
+    padding: 2%;
 }
 
 /* FORMULARIO */

@@ -8,6 +8,7 @@
     <title>E-Shop</title>
 </head>
 <body>
+    <!-- header de index -->
     <header id="paheader" class="header">
         <a href="./index.html"><div class="logo-container"><img src="./img/LogoTemp2.png" alt="Logo"></div></a>
         
@@ -19,11 +20,9 @@
             <nav class="miNav">
                 <ul>
                     <li><a href="./index.html"><div class="miNavDiv">Inicio</div></a></li>
-                    <li><a href="./pages/products.html"><div class="miNavDiv">Productos</div></a></li>
                     <li><a href="./pages/contact.html"><div class="miNavDiv">Contacto</div></a></li>
                     <li><a href="./pages/about.html"><div class="miNavDiv">Quienes somos</div></a></li>
-                    <li><a href="./pages/job.html"><div class="miNavDiv">Trabaja con nosotros</div></a></li>
-                    <li><a href="./pages/testdetailsnojs.html"><div class="miNavDiv">Test Sin JS</div></a></li>
+                    <li><a href="./pages/carrito.html"><div class="miNavDiv">🛒<span id="contador-carrito"></span></div></a></li>
                 </ul>
             </nav>
     </header>
@@ -33,13 +32,13 @@
                 <h1>Bienvenidos a la tienda de VIDA CRISTALINA</h1>
                 <p> Siempre trayéndote las mejores ofertas en cristales ornamentales</p>
             </section>
-            <div class="contenedor-tarjetas">
+            <div id="contenedor-tarjetas" class="contenedor-tarjetas">
                 <section>
                     <h2 class="tituloSecundario textoSecundario">PRINCIPALES OFERTAS</h2>
 
-                    <div class="card-container">
+                    <div id="card-container" class="card-container">
 
-                        <article class="card">
+                        <!-- <article class="card">
                             <img src="./img/productos/Amatista.jpeg" alt="amatista">
                             <h3>Amatista</h3>
                             <p>Amatistum mineralis</p>
@@ -76,7 +75,7 @@
                             <p>Ureum mineralis</p>
                             <p>$2500</p>
                             <button class="btn text-dark">Agregara al carrito</button>
-                        </article>
+                        </article> -->
                         </div>
                 </section>    
             </div>
@@ -102,7 +101,7 @@
         </div>
         <center id="statusElement">...</center>
     </footer>
-    <a href="#main" title="click aquí para volver arriba"><img class="volverArriba" alt="volverArriba" src="./img/up-arrow.png"></a>
+    <a href="#paheader" title="click aquí para volver arriba"><img class="volverArriba" alt="volverArriba" src="./img/up-arrow.png"></a>
         <!--         RECORDAR 
 
         RECORDAR USAR EN LAS IMG VIEW RELATIVO Y NO EN PIXELS
@@ -115,5 +114,9 @@
         COMO LA FLECHITA DE VOLVER ARRIBA
         -->
     <script src="./js/titleanim.js"></script>
+  
+    <script src="./js/index.js" type="module"></script>
+
+    <script src="./js/ui.js" type="module"></script>
 </body>
 </html>

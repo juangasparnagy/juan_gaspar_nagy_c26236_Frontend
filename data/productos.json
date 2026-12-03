@@ -1,0 +1,30 @@
+[
+    {
+        "id":"1",
+        "nombre":"Amatista",
+        "descripcion":"Amatistum mineralis",
+        "precio":4500,
+        "img":"img/productos/Amatista.jpeg"  
+    },
+    {
+        "id":"2",
+        "nombre":"Cielo",
+        "descripcion":"Astra mineralis",
+        "precio":6500,
+        "img":"img/productos/Cielo.jpeg"  
+    },
+    {
+        "id":"3",
+        "nombre":"MulticolorRG",
+        "descripcion":"Mix de rojos y verde",
+        "precio":4500,
+        "img":"img/productos/MulticolorRG.jpeg"  
+    },
+    {
+        "id":"4",
+        "nombre":"Tiberium",
+        "descripcion":"Tiberium C&C",
+        "precio":4500,
+        "img":"img/productos/Tiberium.jpeg"  
+    }
+]

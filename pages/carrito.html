@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="icon" href="../img/icon2.png">
-    <title>E-Shop</title>
+    <title>Carrito</title>
 </head>
 <body>
+    <!-- header para archivos dentro de html -->
     <header id="paheader" class="header">
         <a href="../index.html"><div class="logo-container"><img src="../img/LogoTemp2.png" alt="Logo"></div></a>
         
@@ -19,24 +20,35 @@
             <nav class="miNav">
                 <ul>
                     <li><a href="../index.html"><div class="miNavDiv">Inicio</div></a></li>
-                    <li><a href="./products.html"><div class="miNavDiv">Productos</div></a></li>
                     <li><a href="./contact.html"><div class="miNavDiv">Contacto</div></a></li>
                     <li><a href="./about.html"><div class="miNavDiv">Quienes somos</div></a></li>
-                    <li><a href="./job.html"><div class="miNavDiv">Trabaja con nosotros</div></a></li>
-                    <li><a href="./testdetailsnojs.html"><div class="miNavDiv">Test Sin JS</div></a></li>
-                </ul>
+                    <li><a href="./carrito.html"><div class="miNavDiv">🛒<span id="contador-carrito"></span></div></a></li>
+                    </ul>
             </nav>
     </header>
     <div class="subBody">
-        <main>
-            <p>Acá van las tarjetas (cards) de los productos, si hay tiempo se le pondrán filtros y herramientas para los usuarios. </p>
+        
+        <main id="main">
+            <h1>Carrito de compras</h1>
+            <section id="contenedor-carrito" class="contenedor-tarjetas"></section>
+                
+                <div id="acciones-carrito" class="acciones-carrito">
+                <!-- ACÁ VAN LOS BOTONES DEL CARRITO PONER
+                SE AGREGA DESDE JS, ELIMINAR Y FINALIZAR COMPRA -->
+                </div>
+            <section id="resumen-carrito">
+
+            <!-- RESUMEN CARRITO -->
+
+            </section>
         </main>
+        
     </div>
 
     <footer id="footer">
         <div>
             Sitio desarrollado por Juan Gaspar Nagy <icon>Github</icon>
-            <div><a href="../index.html">Volver a la página principal</a></div>
+            <div><a href="./index.html">Volver a la página principal</a></div>
             <div class="anuncio">
                 <!--para que respete los dos renglones los span están con display block, considerar
                 si se cambia el elemento.-->
@@ -46,8 +58,7 @@
         </div>
         <center id="statusElement">...</center>
     </footer>
-    <script src="../js/titleanim.js"></script>
+    <a href="#paheader" title="click aquí para volver arriba"><img class="volverArriba" alt="volverArriba" src="../img/up-arrow.png"></a>
+    <script src="../js/carrito.js" type="module"></script>
 </body>
-
-
 </html>
